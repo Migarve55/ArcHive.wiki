@@ -38,7 +38,7 @@
 
 ## Install basics
 
-`pacstrap /mnt base linux linux-firmware sudo shadow networkmanager netctl wpa_supplicant vim dialog dhcpcd xf86-input-libinput`
+`pacstrap /mnt base linux linux-firmware grub sudo shadow networkmanager netctl wpa_supplicant vim dialog dhcpcd xf86-input-libinput`
 
 ## Config
 
