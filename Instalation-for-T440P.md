@@ -76,7 +76,7 @@
 
 ## Desktop install
 
-`sudo pacman -S lightdm lightdm-webkit2-greeter man-db man-pages git xorg i3 rxvt-terminal dmenu feh ranger picom network-manager-applet alsa-utils`
+`sudo pacman -S < packages.txt`
 `sudo vim /etc/lightdm/lightdm.conf # Change greeter`
 `git clone https://github.com/Migarve55/ArcHive.git`
 `chmox +x install.sh`
