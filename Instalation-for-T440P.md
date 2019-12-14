@@ -84,7 +84,7 @@
 
 ## Aur helper install
 
-`sudo pacman -S binutils gcc`
+`sudo pacman -S binutils gcc fakeroot`
 `git clone https://aur.archlinux.org/yay.git`
 `cd yay`
 `makepkg -si`
