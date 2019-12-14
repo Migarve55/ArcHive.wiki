@@ -82,7 +82,7 @@
 `chmox +x install.sh`
 `./install.sh`
 
-## Pacman install
+## Aur helper install
 
 `sudo pacman -S binutils gcc`
 `git clone https://aur.archlinux.org/yay.git`
