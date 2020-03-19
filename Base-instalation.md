@@ -38,7 +38,7 @@
 
 ## Install basics
 
-`pacstrap /mnt base linux linux-firmware grub efibootmgr sudo shadow networkmanager netctl wpa_supplicant vim dialog dhcpcd xf86-input-libinput`
+`pacstrap /mnt base linux-lts linux-lts-headers linux-firmware grub efibootmgr sudo shadow networkmanager netctl wpa_supplicant vim dialog dhcpcd xf86-input-libinput`
 
 ## Config
 
@@ -69,7 +69,7 @@
 
 ## Post install
 
-`vim /etc/sudoers # Activate wheel usage`
+`visudo /etc/sudoers # Activate wheel usage`
 `systemctl start NetworkManager.service`
 `systemctl enable NetworkManager.service`
 `sudo pacman -Syyu`
